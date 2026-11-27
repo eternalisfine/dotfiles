@@ -80,6 +80,14 @@ tooltip label {
     border-radius: 10px;
 }
 
+#network.speed {
+    background-color: @module-dark;
+    color: @text-main;
+    padding: 0 8px;
+    border-radius: 10px;
+    margin-right: 4px;
+}
+
 #clock {
     font-weight: 700;
     color: @text-main;

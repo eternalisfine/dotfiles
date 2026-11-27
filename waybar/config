@@ -6,13 +6,21 @@
     
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["clock"],
-  "modules-right": ["custom/clipboard", "bluetooth", "mpris", "custom/warp", "custom/tailscale", "pulseaudio", "tray", "network", "battery"],
+  "modules-right": ["network#speed","custom/clipboard", "bluetooth", "mpris", "custom/warp", "custom/tailscale", "pulseaudio", "tray", "network", "battery"],
 
   "tray": {
     "spacing": 10,
     "icon-size": 18,
     "show-passive-items": true
   },
+
+  "network#speed": {
+  "interface": "wlan0",
+  "interval": 1,
+  "format": "󰇚 {bandwidthDownBytes:>10}  󰕒 {bandwidthUpBytes:>10}",
+  "format-disconnected": "",
+  "tooltip": false
+},
 
   "custom/clipboard": {
     "format": "󰅇",
